@@ -12,6 +12,8 @@ Chức năng các nút được đánh số lần lượt:
 4. Vẽ hình êlíp (Ellipse)
 5. Vẽ hình tròn (Circle)
 
+**Fun fact: ** các nút trên được vẽ bằng tay trên MS Paint.
+
 ## 1. Vẽ hình cơ bản
 Bước 1: Chọn shape trên taskbar. Mặc định bạn sẽ vẽ 1 đường thẳng (Line).
 
