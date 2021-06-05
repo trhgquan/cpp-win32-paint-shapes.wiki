@@ -1,5 +1,3 @@
-# Vẽ hình với Paint
-
 Page này sẽ giới thiệu chức năng vẽ của Paint.
 
 ## 0. Giới thiệu toolbar
