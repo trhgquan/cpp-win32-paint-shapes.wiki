@@ -48,7 +48,7 @@ Q: Còn lỡ mình **không** vẽ một hình nào mà bấm di chuyển như t
 
 A: Thì có cái nịt nó thèm di chuyển!
 
-![chu-tien.jpg](https://2.pik.vn/2021adacf52b-6a7c-4ee2-9e82-4108f504d37e.jpg)
+![chu-tien.jpg](https://2.pik.vn/2021d9e8194b-20dc-4f79-8596-bd62bc6bcab4.jpg)
 
 ## Chọn đúng hình rồi, sao nữa?
 Thì làm Aladin và 40 tên cướp di chuyển vạn vật đi còn chờ gì nữa?
