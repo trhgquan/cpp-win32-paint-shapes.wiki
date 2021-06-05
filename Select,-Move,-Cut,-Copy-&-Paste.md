@@ -44,7 +44,7 @@ Q: Chuyện gì xảy ra nếu mình **không** chọn một hình nào và th�
 A: Mặc định hình được chọn để di chuyển là hình **cuối cùng** bạn vẽ. Cho nên, bạn
 không chọn hình gì hết mà lớ ngớ bấm di chuyển thì **hình được vẽ cuối cùng sẽ di chuyển**.
 
-Q: Còn lỡ mình **không** chọn một hình nào mà bấm di chuyển?
+Q: Còn lỡ mình **không** vẽ một hình nào mà bấm di chuyển như thật?
 
 A: Thì có cái nịt nó thèm di chuyển!
 
