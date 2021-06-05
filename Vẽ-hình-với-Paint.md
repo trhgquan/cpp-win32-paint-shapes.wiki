@@ -14,7 +14,7 @@ Chức năng các nút được đánh số lần lượt:
 
 **Fun fact:** các nút trên được vẽ bằng tay trên MS Paint.
 
-## 1. Vẽ hình cơ bản
+# 1. Vẽ hình cơ bản
 Bước 1: Chọn shape trên taskbar. Mặc định bạn sẽ vẽ 1 đường thẳng (Line).
 
 (gif chọn shape)
@@ -23,17 +23,17 @@ Bước 2: Kéo thả chuột để vẽ hình. Buông chuột ra là xong rồi
 
 (gif kéo thả chuột)
 
-## 2. Vẽ hình nâng cao
-### Chọn màu vẽ.
+# 2. Vẽ hình nâng cao
+## Chọn màu vẽ.
 
 (gif chọn màu + vẽ demo)
 
-### Chọn nét vẽ.
+## Chọn nét vẽ.
 
 (gif chọn nét + vẽ demo)
 
-## 3. Ý tưởng
-### Quá trình vẽ
+# 3. Ý tưởng
+## Quá trình vẽ
 - Mình lưu tất cả các shape đã vẽ vào 1 vector, sau khi thêm mới 1 shape
 vào vector thì mình redraw lại toàn màn hình (dùng [BitBlt](https://docs.microsoft.com/en-us/windows/win32/api/wingdi/nf-wingdi-bitblt) cho đỡ giật và [InvalidateRect](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-invalidaterect) _(không clear background)_ để clear màn hình).
 - Với hình tròn và hình vuông, bắt buộc 2 điểm `topLeft` và `rightBottom` phải nằm
@@ -41,7 +41,7 @@ trên đường chéo của hình vuông. Bài toán đặt ra là phải ánh x
 2 điểm nằm trên cùng 1 đường chéo, và mình nghĩ nó khá đơn giản nếu bạn đọc code của mình 
 `(Source/Library/Geometric.h)`.
 
-### Màu vẽ / nét vẽ
+## Màu vẽ / nét vẽ
 - Với mỗi shape, mình có một object `ShapeGraphic` lưu lại các thông số 
 của shape (nét vẽ, màu vẽ, ..), cài luôn `ShapeGraphic::toString()` để có thể
 in mấy cái thông số này ra dạng text. Mình đặt một global variable `ShapeGraphic`
