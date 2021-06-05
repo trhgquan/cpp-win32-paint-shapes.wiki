@@ -8,3 +8,6 @@ năng của Paint.
 2. Sửa chữa sai lầm - Select, Move, Copy, Cut và Paste.
 3. Lưu lại những gì đã làm - Save & Load workspace.
 4. Export ra file hình - Export to bitmap.
+
+## Devlog
+- [Xem devlog tại blog của tác giả](https://chumeochuixoong.blogspot.com/2021/07/devlog-o-cuoi-ky-csc10003-he-2021.html).
