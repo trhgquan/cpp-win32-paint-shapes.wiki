@@ -1,6 +1,6 @@
 # Vẽ hình với Paint
 
-Chức năng vẽ hình là chức năng cơ bản nhất trong Paint. Rất dễ xài, dễ sai và dễ sửa.
+Page này sẽ giới thiệu chức năng vẽ của Paint.
 
 ## 0. Giới thiệu toolbar
 Các nút trên toolbar hỗ trợ vẽ hình:
