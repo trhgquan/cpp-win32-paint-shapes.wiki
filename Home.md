@@ -1,5 +1,3 @@
-# Paint - chương trình vẽ lung tung các đối tượng hình học.
-
 Wiki này sẽ cung cấp vài hướng dẫn cơ bản, cũng như nêu ý tưởng thực hiện một số chức
 năng của Paint.
 
