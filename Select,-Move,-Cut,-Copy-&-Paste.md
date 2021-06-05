@@ -10,15 +10,16 @@ Các nút trên toolbar giúp bạn làm lại cuộc đời:
 (hình toolbar)
 
 Các nút được đánh số lần lượt:
-1. Vẽ một vùng hình chữ nhật, chọn hình đầu tiên nằm trọn vẹn bên trong vùng đó
-2. Di chuyển hình được chọn
-3. Xóa hình được chọn
-4. Copy hình được chọn
-5. Cắt hình được chọn
-6. Xóa hình được chọn
+1. Vẽ một vùng chọn (Selection) hình chữ nhật, chọn hình đầu tiên nằm trọn vẹn bên trong vùng đó
+2. Di chuyển (Move) hình được chọn
+3. Xóa (Remove) hình được chọn
+4. Copy (Copy) hình được chọn
+5. Cắt (Cut) hình được chọn
+6. Dán (Paste) hình được chọn
 
 # 1. Chọn một hình
-Cách chọn một hình trong Paint rất dễ.
+Cách chọn một hình trong Paint rất dễ. Làm thuần thục bước này là mấy bước sau
+bạn dễ thở hơn á!
 1. Chọn công cụ `Selection` trên toolbar.
 
 2. Kéo thả một vùng. Hình được chọn là hình đầu tiên nằm trọn vẹn trong vùng đó.
@@ -65,3 +66,15 @@ Thì làm Aladin và 40 tên cướp di chuyển vạn vật đi còn chờ gì 
 di chuyển hình, nhưng bấm phát mất luôn:
 
 (gif xóa hình)
+
+# 4. Cut, Copy và Paste.
+
+Y như xóa hình, nhưng có vài cái khác:
+- Với Cut, ta phù phép cho cái hình biến mất khỏi màn hình, sau đó nhấn Paste sẽ
+khiến nó hiện trở lại! (giống [bùa Evanesco](https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_c%C3%A2u_th%E1%BA%A7n_ch%C3%BA_trong_Harry_Potter#Evanesce_(B%C3%B9a_bi%E1%BA%BFn_m%E1%BA%A5t)) trong Harry Potter ấy).
+- Với Copy, ta phù phép nhân bản cái hình thành nhiều hình, cứ nhấn Paste là có
+một hình mới xuất hiện! (giống [Geminio Curse aka *Lời nguyền Nhân bản*](https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_c%C3%A2u_th%E1%BA%A7n_ch%C3%BA_trong_Harry_Potter#Geminio_(L%E1%BB%9Di_nguy%E1%BB%81n_nh%C3%A2n_b%E1%BA%A3n)) trong Harry Potter ấy).
+
+(gif demo cut, copy, paste)
+
+# 5. Ý tưởng
