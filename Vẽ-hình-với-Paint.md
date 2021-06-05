@@ -1,6 +1,6 @@
 Page này sẽ giới thiệu chức năng vẽ của Paint, từ cơ bản đến vài thứ pro vip hơn tí.
 
-## 0. Giới thiệu toolbar
+# 0. Giới thiệu toolbar
 Các nút trên toolbar hỗ trợ vẽ hình:
 
 (hình toolbar)
