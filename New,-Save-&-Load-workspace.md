@@ -44,3 +44,8 @@ Lưu ý là nếu file workspace có dạng `.txt`, nên bạn cũng có thể
 edit được. Cẩn thận edit xong không mở lên được!
 
 # Ý tưởng
+- Nếu bạn chú ý thì các file workspace có đuôi `.txt` và có nội dung khá dễ nhìn. 
+  Mục đích chính là để parse cho dễ, hàm parse sử dụng `Source/Library/Tokeniser.h`; `Shape.parse()` được cài trong tất cả các shape. Tương tự với hàm `Shape.toString()` convert một shape sang `std::string` để ghi vào file.
+- __Còn tại sao mình xài `std::string`, là vì mình thấy
+  chuyển sang binary nó tốn nhiều nước mắt và trầm cảm quá!__ (nhưng bạn có thể tự chuyển
+  sang binary, nhỉ?)
