@@ -4,7 +4,7 @@ năng của Paint.
 ## Cách xài Paint:
 * [Vẽ hình với Paint.](https://github.com/trhgquan/cpp-win32-paint-shapes/wiki/V%E1%BA%BD-h%C3%ACnh-v%E1%BB%9Bi-Paint)
 * [Select, Move, Copy, Cut và Paste.](https://github.com/trhgquan/cpp-win32-paint-shapes/wiki/Select,-Move,-Cut,-Copy-&-Paste)
-* [New, Save & Load workspace.](https://github.com/trhgquan/cpp-win32-paint-shapes/wiki/New,-Save-&-Load-workspace)
+* [Tạo mới, mở & lưu trang vẽ.](https://github.com/trhgquan/cpp-win32-paint-shapes/wiki/T%E1%BA%A1o-m%E1%BB%9Bi,-m%E1%BB%9F-&-l%C6%B0u-trang-v%E1%BA%BD)
 * [Export to bitmap.](https://github.com/trhgquan/cpp-win32-paint-shapes/wiki/Export-to-bitmap)
 
 ## Devlog
