@@ -1,6 +1,8 @@
 Cách lưu lại những gì đã làm, nhớ lại những gì đã lưu và quên hết những gì lầm lỡ.
 
-# 0. Giới thiệu toolbar & menu
+# 0. Giới thiệu toolbar, menu & shortcut
+
+## Toolbar
 
 (hình toolbar)
 
@@ -9,9 +11,15 @@ Các nút trên toolbar được đánh số lần lượt:
 2. Mở trang vẽ.
 3. Lưu trang vẽ.
 
-Ngoài ra, bạn có thể thao tác qua menu:
+## Menu
 
 (hình menu)
+
+## Shortcut
+
+* <kbd>Ctrl</kbd> + <kbd>N</kbd> - Tạo trang vẽ mới
+* <kbd>Ctrl</kbd> + <kbd>O</kbd> - Mở trang vẽ đã lưu
+* <kbd>Ctrl</kbd> + <kbd>S</kbd> - Lưu trang vẽ
 
 # 1. Tạo mới trang vẽ
 
