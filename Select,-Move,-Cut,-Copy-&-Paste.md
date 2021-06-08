@@ -4,7 +4,9 @@ sai lầm mà bạn vô tình tạo ra.
 *Ai cũng có lúc mắc sai lầm. Mình mắc sai lầm và phải trả giá bằng 795k tiền học
 lại 3 chỉ Đại số Tuyến tính.*
 
-# 0. Giới thiệu toolbar
+# 0. Giới thiệu toolbar, menu & shortcut
+
+## Toolbar
 Các nút trên toolbar giúp bạn làm lại cuộc đời:
 
 (hình toolbar)
@@ -16,6 +18,18 @@ Các nút được đánh số lần lượt:
 4. Copy (Copy) hình được chọn
 5. Cắt (Cut) hình được chọn
 6. Dán (Paste) hình được chọn
+
+## Menu
+
+Các option này nằm trong menu Chỉnh sửa:
+
+(hình menu chỉnh sửa)
+
+## Shortcut
+
+* <kbd>Ctrl</kbd> + <kbd>X</kbd> - Cắt (Cut)
+* <kbd>Ctrl</kbd> + <kbd>C</kbd> - Chép (Copy)
+* <kbd>Ctrl</kbd> + <kbd>V</kbd> - Dán (Paste)
 
 # 1. Chọn một hình
 Cách chọn một hình trong Paint rất dễ. Làm thuần thục bước này là mấy bước sau
@@ -67,13 +81,15 @@ di chuyển hình, nhưng bấm phát mất luôn:
 
 (gif xóa hình)
 
-# 4. Cut, Copy và Paste.
+# 4. Cắt (Cut), Chép (Copy) và Dán (Paste)
 
 Y như xóa hình, nhưng có vài cái khác:
 - Với Cut, ta phù phép cho cái hình biến mất khỏi màn hình, sau đó nhấn Paste sẽ
 khiến nó hiện trở lại! (giống [bùa Evanesco](https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_c%C3%A2u_th%E1%BA%A7n_ch%C3%BA_trong_Harry_Potter#Evanesce_(B%C3%B9a_bi%E1%BA%BFn_m%E1%BA%A5t)) trong Harry Potter ấy).
 - Với Copy, ta phù phép nhân bản cái hình thành nhiều hình, cứ nhấn Paste là có
 một hình mới xuất hiện! (giống [Geminio Curse aka *Lời nguyền Nhân bản*](https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_c%C3%A2u_th%E1%BA%A7n_ch%C3%BA_trong_Harry_Potter#Geminio_(L%E1%BB%9Di_nguy%E1%BB%81n_nh%C3%A2n_b%E1%BA%A3n)) trong Harry Potter ấy).
+
+Và cái gì quan trọng phải nhắc đi nhắc lại nhiều lần: **NHỚ CHỌN ĐÚNG HÌNH!**
 
 (gif demo cut, copy, paste)
 
