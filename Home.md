@@ -8,4 +8,4 @@ năng của Paint.
 * [Export to bitmap.](https://github.com/trhgquan/cpp-win32-paint-shapes/wiki/Export-to-bitmap)
 
 ## Devlog
-- [Xem devlog tại blog của tác giả](https://chumeochuixoong.blogspot.com/2021/07/devlog-o-cuoi-ky-csc10003-he-2021.html).
+- [Xem devlog tại blog của tác giả](https://chumeochuixoong.blogspot.com/2021/06/devlog-lab-project-2-mon-csc10003-he.html).
