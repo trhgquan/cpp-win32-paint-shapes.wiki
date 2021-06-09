@@ -3,25 +3,16 @@ Page này sẽ giới thiệu chức năng vẽ của Paint, từ cơ bản đ�
 # 0. Giới thiệu toolbar
 Các nút trên toolbar hỗ trợ vẽ hình:
 
-(hình toolbar)
+![Capture.PNG](https://2.pik.vn/2021d3ac1254-f937-4ffd-87dc-1bbd80634d44.png)
 
-Chức năng các nút được đánh số lần lượt:
-1. Vẽ đường thẳng (Line)
-2. Vẽ hình chữ nhật (Rectangle)
-3. Vẽ hình vuông (Square)
-4. Vẽ hình êlíp (Ellipse)
-5. Vẽ hình tròn (Circle)
-
-**Fun fact:** các nút trên được vẽ bằng tay trên MS Paint.
+**Fun fact:** icon các nút trên được vẽ bằng MS Paint (và tất nhiên là tự vẽ!)
 
 # 1. Vẽ hình cơ bản
 Bước 1: Chọn shape trên taskbar. Mặc định bạn sẽ vẽ 1 đường thẳng (Line).
 
-(gif chọn shape)
-
 Bước 2: Kéo thả chuột để vẽ hình. Buông chuột ra là xong rồi ó!
 
-(gif kéo thả chuột)
+![source.gif](https://i.giphy.com/media/Pk9schrtqvQXrS3dmK/source.gif)
 
 # 2. Vẽ hình nâng cao
 ## Chọn màu vẽ.
