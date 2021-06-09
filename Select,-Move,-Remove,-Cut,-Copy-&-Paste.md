@@ -26,7 +26,7 @@ Các option này nằm trong menu Chỉnh sửa:
 (hình menu chỉnh sửa)
 
 ## Shortcut
-
+* <kbd>DELETE</kbd> - Xóa (Remove)
 * <kbd>Ctrl</kbd> + <kbd>X</kbd> - Cắt (Cut)
 * <kbd>Ctrl</kbd> + <kbd>C</kbd> - Chép (Copy)
 * <kbd>Ctrl</kbd> + <kbd>V</kbd> - Dán (Paste)
