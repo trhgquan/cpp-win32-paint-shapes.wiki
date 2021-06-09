@@ -12,16 +12,25 @@ Bước 1: Chọn shape trên taskbar. Mặc định bạn sẽ vẽ 1 đường
 
 Bước 2: Kéo thả chuột để vẽ hình. Buông chuột ra là xong rồi ó!
 
-![source.gif](https://i.giphy.com/media/Pk9schrtqvQXrS3dmK/source.gif)
+![](https://media.giphy.com/media/Pk9schrtqvQXrS3dmK/giphy-downsized-large.gif)
+
+[Hình gốc xem ở đây cho to và rõ](https://media.giphy.com/media/Pk9schrtqvQXrS3dmK/source.gif)
+
+*Xin lỗi vì gif nhìn hơi sida, mình upload lên giphy rồi nhúng về nhưng GitHub làm giảm
+chất lượng & kích thước* :(
 
 # 2. Vẽ hình nâng cao
 ## Chọn màu vẽ.
 
-(gif chọn màu + vẽ demo)
+![](https://media.giphy.com/media/rseNEghPwl8ccvEfsD/giphy-downsized-large.gif)
+
+[Hình gốc xem ở đây cho to và rõ](https://media.giphy.com/media/rseNEghPwl8ccvEfsD/source.gif)
 
 ## Chọn nét vẽ.
 
-(gif chọn nét + vẽ demo)
+![](https://media.giphy.com/media/NJ4AoeYP6EukT4dxoa/giphy-downsized-large.gif)
+
+[Hình gốc xem ở đây cho to và rõ](https://media.giphy.com/media/NJ4AoeYP6EukT4dxoa/source.gif)
 
 # 3. Ý tưởng
 ## Quá trình vẽ
