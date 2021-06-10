@@ -87,9 +87,9 @@ một hình mới xuất hiện! (giống [Geminio Curse aka *Lời nguyền Nh�
 
 Và cái gì quan trọng phải nhắc đi nhắc lại nhiều lần: **NHỚ CHỌN ĐÚNG HÌNH!**
 
-![](https://media.giphy.com/media/zmMipKF5Dk1YqUgExb/giphy-downsized-large.gif)
+![](https://media.giphy.com/media/ijnYL5NfCAWwmDL0hT/giphy-downsized-large.gif)
 
-[Hình gốc xem ở đây cho to và rõ](https://media.giphy.com/media/zmMipKF5Dk1YqUgExb/source.gif)
+[Hình gốc xem ở đây cho to và rõ](https://media.giphy.com/media/ijnYL5NfCAWwmDL0hT/source.gif)
 
 # 5. Ý tưởng
 Q: Tư duy kiểu gì mà chỉ chọn đúng 1 hình duy nhất thôi?
