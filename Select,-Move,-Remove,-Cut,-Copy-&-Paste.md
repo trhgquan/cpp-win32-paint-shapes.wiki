@@ -9,21 +9,13 @@ lại 3 chỉ Đại số Tuyến tính.*
 ## Toolbar
 Các nút trên toolbar giúp bạn làm lại cuộc đời:
 
-(hình toolbar)
-
-Các nút được đánh số lần lượt:
-1. Vẽ một vùng chọn (Selection) hình chữ nhật, chọn hình đầu tiên nằm trọn vẹn bên trong vùng đó
-2. Di chuyển (Move) hình được chọn
-3. Xóa (Remove) hình được chọn
-4. Copy (Copy) hình được chọn
-5. Cắt (Cut) hình được chọn
-6. Dán (Paste) hình được chọn
+![Capture.PNG](https://2.pik.vn/2021ddf68034-3feb-419b-a813-4ed5d4491b53.png)
 
 ## Menu
 
 Các option này nằm trong menu Chỉnh sửa:
 
-(hình menu chỉnh sửa)
+![Capture.PNG](https://2.pik.vn/20210fb20b47-3e77-45e4-a935-7f2db54596b5.png)
 
 ## Shortcut
 * <kbd>DELETE</kbd> - Xóa (Remove)
@@ -36,11 +28,11 @@ Cách chọn một hình trong Paint rất dễ. Làm thuần thục bước nà
 bạn dễ thở hơn á!
 1. Chọn công cụ `Selection` trên toolbar.
 
-2. Kéo thả một vùng. Hình được chọn là hình đầu tiên nằm trọn vẹn trong vùng đó.
+2. Kéo thả một vùng. Hình được chọn là hình đầu tiên **nằm trọn vẹn bên trong vùng đó***.
 
-(gif mô tả kéo thả)
+*Gif demo mình để chung với section di chuyển!*
 
-**Tips:** Bạn có thể chọn 7749 hình bằng cách vẽ một hình chữ nhật bao quanh mỗi
+**Fact:** Bạn có thể chọn 7749 hình bằng cách vẽ một hình chữ nhật bao quanh mỗi
 hình, nhưng không thể vẽ một hình chữ nhật nào để chọn người yêu cả.
 
 # 2. Di chuyển hình
@@ -72,14 +64,18 @@ Thì làm Aladin và 40 tên cướp di chuyển vạn vật đi còn chờ gì 
 
 2. Kéo thả hình vào chỗ thích hợp
 
-(gif di chuyển hình)
+![](https://media.giphy.com/media/sDj8V4ABLutf9q719D/giphy-downsized-large.gif)
+
+[Hình gốc xem ở đây cho to và rõ](https://media.giphy.com/media/sDj8V4ABLutf9q719D/source.gif)
 
 # 3. Xóa hình.
 
 Đòi hỏi bạn phải làm thuần thục luxury pro vip các phần 1 và 2. Nôm na là giống 
 di chuyển hình, nhưng bấm phát mất luôn:
 
-(gif xóa hình)
+![](https://media.giphy.com/media/PpLnsupFgOQoUXQjFm/giphy-downsized-large.gif)
+
+[Hình gốc xem ở đây cho to và rõ](https://media.giphy.com/media/PpLnsupFgOQoUXQjFm/source.gif)
 
 # 4. Cắt (Cut), Chép (Copy) và Dán (Paste)
 
@@ -94,3 +90,12 @@ Và cái gì quan trọng phải nhắc đi nhắc lại nhiều lần: **NHỚ 
 (gif demo cut, copy, paste)
 
 # 5. Ý tưởng
+Q: Tư duy kiểu gì mà chỉ chọn đúng 1 hình duy nhất thôi?
+
+A: Đảm bảo user chắc chắn với lựa chọn của mình, cùng lắm thì chỉ xóa 1 shape thôi
+không ảnh hưởng nhiều.
+
+*Xạo đấy. Xử lý việc xóa nhiều shape cùng một lúc nó cực hơn nhiều, về ý tưởng là phải 
+chọn những shape nằm trong vùng selection, sau đó xóa khỏi vector hình ban đầu. Nếu mình 
+có cấu trúc dữ liệu hợp lý hơn + thuật toán ổn hơn thì sẽ cân nhắc, còn đây là làm naive 
+duyệt mảng O(n) nên không mạo hiểm.*
