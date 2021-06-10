@@ -4,16 +4,11 @@ Cách lưu lại những gì đã làm, nhớ lại những gì đã lưu và qu
 
 ## Toolbar
 
-(hình toolbar)
-
-Các nút trên toolbar được đánh số lần lượt:
-1. Tạo mới trang vẽ.
-2. Mở trang vẽ.
-3. Lưu trang vẽ.
+![Capture.PNG](https://2.pik.vn/2021d09cb9f0-ffad-479a-b56f-ff1ab7bd3f58.png)
 
 ## Menu
 
-(hình menu)
+![Capture.PNG](https://2.pik.vn/2021bf0bbe0a-d81c-40fe-a38d-b88b137f1d70.png)
 
 ## Shortcut
 
