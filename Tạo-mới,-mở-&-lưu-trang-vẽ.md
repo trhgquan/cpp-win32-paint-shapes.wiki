@@ -27,7 +27,9 @@ thêm vào một confirm box nho nhỏ để xác nhận xem bạn có **thực 
 Nhấn Yes để reset mà không nuối tiếc, No để mở menu lưu lại trang vẽ,
 và Cancel để tiếp tục thao tác nhé!
 
-(gif new workspace)
+![](https://media.giphy.com/media/08TD5vntSvD8Sn7Hmn/giphy.gif)
+
+[Hình gốc xem ở đây cho to và rõ](https://media.giphy.com/media/08TD5vntSvD8Sn7Hmn/source.gif)
 
 # 2. Lưu trang vẽ.
 
@@ -36,7 +38,9 @@ hiện ra, cho phép bạn chọn đường dẫn và tên file để lưu.
 
 Nhấn Save để lưu lại nhé!
 
-(gif save workspace)
+![](https://media.giphy.com/media/2Oacjqbh7XWJyd6wyM/giphy.gif)
+
+[Hình gốc xem ở đây cho to và rõ](https://media.giphy.com/media/2Oacjqbh7XWJyd6wyM/source.gif)
 
 # 3. Mở trang vẽ đã lưu.
 
@@ -45,6 +49,10 @@ sau đó mở lên.
 
 Lưu ý là file trang vẽ có định dạng text `.txt`, nên bạn cũng có thể
 edit được. Cẩn thận edit xong không mở lên được!
+
+![](https://media.giphy.com/media/fFrpWNMKGNVveSB3z6/giphy.gif)
+
+[Hình gốc xem ở đây cho to và rõ](https://media.giphy.com/media/fFrpWNMKGNVveSB3z6/source.gif)
 
 # Ý tưởng
 - Nếu bạn chú ý thì các file trang vẽ có đuôi `.txt` và có nội dung khá dễ nhìn. 
