@@ -17,4 +17,4 @@ nếu bạn không thấy rõ bấm vào xem giúp mình nhé!**
 * [Export to bitmap.](https://github.com/trhgquan/cpp-win32-paint-shapes/wiki/Export-to-bitmap)
 
 ## Devlog
-- [Xem devlog tại blog của tác giả](https://chumeochuixoong.blogspot.com/2021/06/devlog-lab-project-2-mon-csc10003-he.html).
+* [Devlog](https://github.com/trhgquan/cpp-win32-paint-shapes/wiki/Devlog).
