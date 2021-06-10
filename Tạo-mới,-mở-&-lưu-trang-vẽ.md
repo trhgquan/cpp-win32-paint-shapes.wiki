@@ -22,10 +22,11 @@ Cách lưu lại những gì đã làm, nhớ lại những gì đã lưu và qu
 
 Đặt vấn đề: giả sử bạn đã thao tác từ trước và lỡ tay nhấn nút này,
 thế là sẽ reset hết! Vậy nên, mình đã đi tắt đón đầu xu thế, 
-thêm vào một confirm box nho nhỏ để xác nhận xem bạn có **thực sự** muốn reset không.
+thêm vào một confirm box nho nhỏ để xác nhận xem bạn có muốn save
+trước khi reset không.
 
-Nhấn Yes để reset mà không nuối tiếc, No để mở menu lưu lại trang vẽ,
-và Cancel để tiếp tục thao tác nhé!
+Nhấn No để reset mà không nuối tiếc, Yes để mở menu lưu lại trang vẽ,
+và Cancel để cảm thấy hối hận mà quay lại vẽ vời tiếp nhé!
 
 ![](https://media.giphy.com/media/08TD5vntSvD8Sn7Hmn/giphy.gif)
 
