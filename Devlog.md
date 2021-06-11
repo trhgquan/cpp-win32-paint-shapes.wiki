@@ -1,8 +1,4 @@
-<p>15/06/2021 - end!</p>
-<p>14/06/2021</p>
-<p>13/06/2021</p>
-<p>12/06/2021</p>
-<p>11/06/2021</p>
+<h2 style="text-align: left;">15/06/2021 - end!</h2>
 <h2 style="text-align: left;">10/06/2021</h2>
 <p></p>
 <ul style="text-align: left;">
