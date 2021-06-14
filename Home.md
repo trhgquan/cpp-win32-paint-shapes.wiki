@@ -10,6 +10,9 @@ nếu bạn không thấy rõ bấm vào xem giúp mình nhé!**
 
 **Chân thành xin lỗi và cảm ơn ạ!**
 
+## Video demo
+[Video demo vẽ chú mèo máy Đô rê mon](https://www.youtube.com/watch?v=uHDDig_Wu0Y)
+
 ## Cách xài Paint:
 * [Vẽ hình với Paint.](https://github.com/trhgquan/cpp-win32-paint-shapes/wiki/V%E1%BA%BD-h%C3%ACnh-v%E1%BB%9Bi-Paint)
 * [Select, Move, Remove, Copy, Cut và Paste.](https://github.com/trhgquan/cpp-win32-paint-shapes/wiki/Select,-Move,-Remove,-Cut,-Copy-&-Paste)
