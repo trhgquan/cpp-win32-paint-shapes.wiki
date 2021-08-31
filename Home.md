@@ -10,6 +10,9 @@ nếu bạn không thấy rõ bấm vào xem giúp mình nhé!**
 
 **Chân thành xin lỗi và cảm ơn ạ!**
 
+## Update 31/08/2021
+Cập nhật workflow tự build & upload release artifact. Giờ bạn có thể tải về bản x64 ở mục [Release](https://github.com/trhgquan/cpp-win32-paint-shapes/releases).
+
 ## Video demo
 [Video demo vẽ chú mèo máy Đô rê mon](https://www.youtube.com/watch?v=uHDDig_Wu0Y)
 
