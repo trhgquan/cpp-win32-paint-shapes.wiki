@@ -1,4 +1,22 @@
-<h2 style="text-align: left;">15/06/2021 - end!</h2>
+<h2 style="text-align: left;">31/08/2021</h2>
+<p></p>
+<ul style="text-align: left;">
+  <li>Cập nhật LICENSE & workflow upload release artifact. Giờ có thể download bản x64 mà không cần clone về build cho mệt (tất nhiên bản x86 vẫn phải tự clone về build)</li>
+</ul>
+<p></p>
+<h2 style="text-align: left;">29/06/2021</h2>
+<p></p>
+<ul style="text-align: left;">
+  <li>Thầy Quang dạy kỹ thuật vip pro: xài singleton với smart pointer; vậy nên áp dụng luôn
+  </li>
+</ul>
+<p></p>
+<h2 style="text-align: left;">15/06/2021</h2>
+<p></p>
+<ul style="text-align: left;">
+  <li>Submit đồ án</li>
+</ul>
+<p></p>
 <h2 style="text-align: left;">10/06/2021</h2>
 <p></p>
 <ul style="text-align: left;">
